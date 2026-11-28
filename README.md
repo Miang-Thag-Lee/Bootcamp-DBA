@@ -7,4 +7,5 @@ Soy ingeniero inustrial con 3 años de experiencia
 - Aprender
 - Ver anime
 
-![Mi familia](Bootcamp-DBA\Imagenes\Foto.jpeg)
+![Mi familia](Bootcamp-DBA/Imagenes/Foto.jpeg)
+
