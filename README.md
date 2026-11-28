@@ -7,4 +7,5 @@ Soy ingeniero inustrial con 3 años de experiencia
 - Aprender
 - Ver anime
 - Comer
-![Mi familia](Imagenes/Foto.jpeg)
+
+<img src="./Imagenes/Foto.jpeg" width="500">
